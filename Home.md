@@ -1,4 +1,4 @@
-## Welcome to the ColorsExample wiki!
+`<center>`## Welcome to the ColorsExample wiki!`</center>`
 
 
 ColorsExample is an Arduino sketch for the [LightBlue Bean](https://punchthrough.com/bean/) from Punch Through Design and is intended to help users get started with the [Handy BLE](https://itunes.apple.com/us/app/handy-ble/id985786496?ls=1&mt=8) app from the iTunes App Store. Handy BLE includes a 'Colors Example' project that is already set up to work with the LightBlue Bean when running this sketch. 
